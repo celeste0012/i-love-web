@@ -7,3 +7,9 @@ elem.addEventListener("change", () => {
     console.log("File selected: ", elem.files[0]);
   }
 });
+
+
+
+// KIJK NIET HIERBOVEN DIT IS GEKOPIEËERD!!!!!!
+
+
