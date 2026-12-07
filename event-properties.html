@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button></button>
+    <script>
+        const button = document.querySelector("button")
+
+        button.addEventListener("click", (event) => {
+  console.log(event.type);      // "click"
+  console.log(event.target);    // element clicked
+  console.log(event.timeStamp); // when element was created
+});
+
+button.addEventListener("mouseenter" , (event) => {
+  console.log(event.clientX) // leest waar op de x-as de muis is
+  console.log(event.ctrlKey) // leest of de ctrl key is ingedrukt
+  console.log(event.screenY) // leest de y-coordinaten van de muis in verhouding met het scherm
+  console.log(event.shiftKey) // leest of de shift key is ingedrukt
+})
+
+button.addEventListener("keydown" , (event) => {
+    console.log(event.ctrlKey) // leest of de ctrl key is ingedrukt
+    console.log(event.altKey) // leest of de alt key is ingedrukt
+    console.log(event.metaKey) //leest of de key (meta of de vervanging) is ingedrukt
+})
+    </script>
+</body>
+</html>
