@@ -7,10 +7,24 @@
 </head>
 <body>
     <form>
-        <label>text hier
-            <input type="text" required>
-        </label>
+        <fieldset>
+            <legend>radio buttons</legend>
+            <input type="radio" name="radio" required>1
+            <input type="radio" name="radio" required>2
+            <input type="radio" name="radio" required>3
+        </fieldset>
         <button type="submit">Verstuur</button>
     </form>
+    <style>
+        fieldset:has(:user-valid) {
+            background-color: greenyellow;
+            color: black;
+            border: green 5px solid;
+        }
+        fieldset:has(:user-invalid) {
+            background-color: lightcoral;
+        }
+        
+    </style>
 </body>
 </html>
