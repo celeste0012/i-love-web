@@ -7,13 +7,18 @@
 </head>
 <body>
     <form>
-        <fieldset>
+        <!-- <fieldset>
             <legend>radio buttons</legend>
             <input type="radio" name="radio" required>1
             <input type="radio" name="radio" required>2
             <input type="radio" name="radio" required>3
+        </fieldset> -->
+        <fieldset>
+            <label>Name here
+                <input type="text" id="text" required>
+            </label>
         </fieldset>
-        <button type="submit">Verstuur</button>
+        <button type="submit">Send</button>
     </form>
     <style>
         fieldset:has(:user-valid) {
@@ -26,5 +31,17 @@
         }
         
     </style>
+    <script>
+        const myInput = document.querySelector("input#text")
+        myInput.addEventListener("invalid" , doThis)
+        function doThis() {
+            myInput.setCustomValidity("You NEED to fill this in.")
+        }
+        myInput.addEventListener("input" , doThat)
+
+        function doThat() {
+            myInput.setCustomValidity("Like: Sam Smith")
+        }
+    </script>
 </body>
 </html>
